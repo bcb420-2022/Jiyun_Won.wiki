@@ -1,6 +1,3 @@
-
-{{TOC right}}
-
 Welcome to the Jiyun_Won wiki!
 
 * BCB Specialist | Statistics Minor 
