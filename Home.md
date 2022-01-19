@@ -4,4 +4,4 @@ Welcome to the Jiyun_Won wiki!
 * Email: karen.won@mail.utoronto.ca
 
 ## Journals
-[[1. Account Setup]]
+1. [[Account Setup]]
