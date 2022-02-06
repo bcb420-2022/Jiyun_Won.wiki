@@ -6,5 +6,6 @@ Welcome to the Jiyun_Won wiki!
 ## Course Journals:
 1. [[Account Setup]]
 2. [[Docker Setup]]
+3. [[R Basics - Review]]
 
 ## Assignments:
