@@ -6,13 +6,13 @@ Date started: 2022-01-13; completed: 2022-01-14
 
 ## Objective:
 Install and learn about Docker. \
-Learn how to use the bcb420 winter 2022 image to run all assignments for this course. \
+Learn how to use the bcb420 winter 2022 image to run all assignments for this course. 
 
 
 ## Procedure:
 
 **What is Docker:**
-* Container Platform; Docker allows multiple containers (instance of an image) to run on the server. \
+* Container Platform; Docker allows multiple containers (instance of an image) to run on the server. 
 
 **Basic terms:**
 * _Container_: an instance of an image; the self-contained running system; multiple containers derived from the same image. 
