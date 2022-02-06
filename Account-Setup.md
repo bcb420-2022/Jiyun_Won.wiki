@@ -1,3 +1,9 @@
+
+***
+Time estimated: 2 h; taken: 2 h; \
+Date started: 2022-01-13; completed: 2022-01-14
+***
+
 ## Objective:
 Set up Student Wiki and Course Journal. 
 
