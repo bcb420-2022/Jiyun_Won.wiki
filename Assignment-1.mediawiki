@@ -6,13 +6,36 @@ Date started: 2022-02-18; completed: 2022-02-22
 -----
 
 ==Objective==
+*Select an Expression Dataset 
+*Clean the data 
+*Map to HUGO symbols 
+*Normalize the dataset 
+*Interpret and Document 
 
 ==Procedure==
 
 ===Select an Expression Data Set===
+* Selected healthy human cells
+* Since I am interested in cancer research, I filtered the search to only show cancer researches 
+* Checked if the research was performed with sufficient biological replicates 
+* Experiment not older than 10 years. 
+* Dataset chosen: GSE84054
+<br> 
+* Paper on the dataset: Transcriptome profiling of ER+ breast cancer primary tumour and its tumorsphere derivative 
+** The study reveals that Chromosome 1q21.3 amplification is a crucial component of a breast cancer diagnosis. 
+** Serve as a trackable biomarker and therapeutic target. 
+
+
 ===Clean the Dataset===
+* First downloaded data using GEOquery. 
+* Created new dataset specifying two types of tumour progression (primary, sphere).
+* Use edgeR to filter out unnecessary data. 
+* Final remaining gene counts: 19873
+
 ===Map and Normalize the data===
+* Density plot, box plot pre-normalization. 
+* TMM normalization conducted using edgeR package. 
+* Density plot, box plot, MDS plot post-normalization. 
 
-==Result==
-
-==Conclusion==
+==Result/Conclusion==
+* 
