@@ -39,4 +39,5 @@ Date started: 2022-02-18; completed: 2022-02-22
 
 ==Result/Conclusion==
 * Created RNotebook and successfully conducted cleaning and normalization of the dataset chosen. 
-** 
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.Rmd  A1.Rmd]
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.html  A1.html]
