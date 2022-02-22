@@ -38,4 +38,5 @@ Date started: 2022-02-18; completed: 2022-02-22
 * Density plot, box plot, MDS plot post-normalization. 
 
 ==Result/Conclusion==
-* 
+* Created RNotebook and successfully conducted cleaning and normalization of the dataset chosen. 
+** 
