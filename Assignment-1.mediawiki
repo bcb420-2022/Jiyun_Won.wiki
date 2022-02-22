@@ -41,3 +41,28 @@ Date started: 2022-02-18; completed: 2022-02-22
 * Created RNotebook and successfully conducted cleaning and normalization of the dataset chosen. 
 ** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.Rmd  A1.Rmd]
 ** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.html  A1.html]
+
+<br>
+Interpret and Document <br>
+* What are the control and test conditions of the dataset? 
+**The control condition was the primary tumour samples. 
+**The test condition consists of the sphere tumours. 
+
+*Why is the dataset of interest to you?
+**The dataset was interesting as I am interested in investigating cancer diagnostic research and this research suggested possible diagnostic biomarkers that can contribute in detecting breast cancer. 
+
+*Were there expression values that were not unique for specific genes? How did you handle these? 
+** There were duplicate genes but the numbers were small enough to not exclude them since it did not hve significant impact on the data process. 
+
+*Were there expression values that could not be mapped to current HUGO symbols? 
+** Yes, but the total mapped symbols were more than 96% of the orginal dataset so it was disregarded. 
+
+*How many outliers were removed? 
+** According to the boxplot there were 24 outliers detected and were not included in the boxplot image. 
+** and the only manually removed outliers were the ones with low counts. 
+
+*How did you handle replicates? 
+** The ncbi GEO page indicated that 12 out of 24 replicates were primary tumour and other 12 were sphere, so I handled them by sorting them into two groups.
+
+*What is the final coverage of your dataset? 
+** The final coverage of the data set is 34.70% 
