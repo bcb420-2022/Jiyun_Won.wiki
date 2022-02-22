@@ -1,0 +1,15 @@
+__TOC__
+
+Welcome to the Jiyun_Won wiki!
+
+* BCB Specialist | Statistics Minor 
+* Email: karen.won@mail.utoronto.ca
+
+= Course Journals =
+1. [[Account Setup]] <br>
+2. [[Docker Setup]] <br>
+3. [[R Basics - Review]] <br>
+4. [[Finding a Dataset]] <br>
+
+
+= Assignments =
