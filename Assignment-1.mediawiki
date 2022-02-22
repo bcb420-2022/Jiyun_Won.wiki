@@ -1,2 +1,18 @@
 __TOC__
 
+-----
+Time estimated: 10 h; taken:  h; <br>
+Date started: 2022-02-18; completed: 2022-02-22
+-----
+
+==Objective==
+
+==Procedure==
+
+===Select an Expression Data Set===
+===Clean the Dataset===
+===Map and Normalize the data===
+
+==Result==
+
+==Conclusion==
