@@ -6,9 +6,9 @@ Welcome to the Jiyun_Won wiki!
 * Email: karen.won@mail.utoronto.ca
 
 = Course Journals =
-1. [[1. Account Setup]] <br>
-2. [[2. Docker Setup]] <br>
-3. [[3. R Basics - Review]] <br>
+[[1. Account Setup]] <br>
+[[2. Docker Setup]] <br>
+[[3. R Basics Review]] <br>
 
 
 = Assignments =
