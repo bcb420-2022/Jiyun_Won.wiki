@@ -12,4 +12,4 @@ Welcome to the Jiyun_Won wiki!
 [[Homework 4: Annotation Sources]]
 
 = Assignments =
-1. [[Assignment 1]] <br>
+[[A1: Data Set Selection and Initial Processing]] <br>
