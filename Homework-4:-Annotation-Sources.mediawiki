@@ -6,14 +6,34 @@ Date started: 2022-03-01; completed: 2022-03-01
 ------
 
 ==Objective==
-
+Find an annotation data set for human genes and explain. 
 
 ==Procedure==
-
+Searched for human gene annotation database on google scholar. 
+Found database: DGA (The Disease and Gene Annotations) 
 
 ==Result==
-* 
+* 1. What sort of data is it? What sort of information does it offer us?
+** The Disease and Gene Annotations (DGA) is a database that provides integrative annotation of the human genes in a disease network context. This database allows effective download and visualization of Disease Ontology tree structure and annotations. The Gene Reference Into Function (GeneRIF), Disease Ontology (DO), and Molecular Interaction Network (MIN)are the resources used to build disease-to-disease and gene-to-gene relationships through semantic mapping. 
+<br>
+* 2. When and where was it published? Was it published?
+** First published in 2012 at the Northwestern University, Clinical and Translational Sciences Institute. 
+<br>
+* 3. Is this annotation set updated regularly or is it a static source?
+** The source is not updated regularly. According to the publication revision date, the set was updated for a few months in 2012 but is at a static position currently. 
+<br>
+* 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+** It can be found on [http://dga.nubic.northwestern.edu Northwestern University page] and the publication specifying the details could be found [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3531051/#:~:text=Disease%20and%20Gene%20Annotations%20database,version%203%20revision%202510%2C%20which here].
+<br>
+* 5. How is the data formatted and released? Does it exist in some sort of standard file format?
+** The resulting visualization could be in several formats, the hierarchical ontology navigator, table view (can be downloaded as a CSV file), and the network graph navigator. 
+<br>
+* 6. What identifiers are associated with these annotations?
+** The database uses DO to organize the disease-related annotations and the DO can be organized as a directed acyclic graph where each node is assigned a unique identifier prefixed with "DOID:". 
+<br>
 
 ==Conclusion==
-
+The DGA annotation database provides a computational network-oriented system in organizing disease-gene annotation and acts as a valuable resource in investigating drug repositioning opportunities. 
+<br>
 ==Reference==
+Peng, Kai et al. “The Disease and Gene Annotations (DGA): an annotation resource for human disease.” Nucleic acids research vol. 41,Database issue (2013): D553-60. doi:10.1093/nar/gks1244
