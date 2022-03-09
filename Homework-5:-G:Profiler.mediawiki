@@ -40,6 +40,6 @@ Using the [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt 
 <br>
 
 ==Conclusion==
-
+Through this activity, the gene enrichment analysis was conducted using g: profiler and the biological pathway of the gene was able to be identified. 
 <br>
 ==Reference==
