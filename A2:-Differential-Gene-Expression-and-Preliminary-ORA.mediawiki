@@ -18,11 +18,13 @@ Date started: 2022-03-15; completed: 2022-03-16
 * Calculate p-values for each of the genes 
 * Calculate number of gene passed the threshold p-value < 0.05 and number of genes that passed correction. 
 * Model binomial distribution gene counts using edgeR for differential expression calculation. 
-* Plot BCV to estimate dispersion 
-
+* Plot BCV to estimate dispersion. 
+* Calculate differential expression using Quasi liklihood model. (Quasi used for complicated models and for bulk RNASeq experiments.) 
+* Used ComplexHeatmap package to visualize differentially expressed genes. 
 
 ===Thresholded over-representation Analysis ===
-* 
+* Used g:profiler to perform tasks. 
+* gene lists used were 'allGenes', 'upregulated_genes', 'downregulated_genes'. 
 
 ===Interpretation ===
 * 
