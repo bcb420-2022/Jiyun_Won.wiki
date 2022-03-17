@@ -1,0 +1,36 @@
+__TOC__
+
+-----
+Time estimated: 10 h; taken:  7h; <br>
+Date started: 2022-03-15; completed: 2022-03-16
+-----
+
+==Objective==
+* Differential Gene Expression 
+* Thresholded over-representation Analysis 
+
+==Procedure==
+* Using the same data chosen in A1, load the data as data frame. 
+* Plot MDS to demonstrate the choice of data. 
+* install and load necessary packages. 
+
+===Differential Gene Expression ===
+* Calculate p-values for each of the genes 
+* Calculate number of gene passed the threshold p-value < 0.05 and number of genes that passed correction. 
+* Model binomial distribution gene counts using edgeR for differential expression calculation. 
+* Plot BCV to estimate dispersion 
+
+
+===Thresholded over-representation Analysis ===
+* 
+
+===Interpretation ===
+* 
+
+==Result/Conclusion==
+* Created RNotebook and successfully conducted differential gene expression by plotting visual representations and thresholded over-representation analysis. 
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.Rmd  A1.Rmd]
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.html  A1.html]
+
+<br>
+
