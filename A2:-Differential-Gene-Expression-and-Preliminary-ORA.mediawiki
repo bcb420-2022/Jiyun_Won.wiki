@@ -43,8 +43,8 @@ According to the result the upregulated genes are mostly metabolic and cellular 
 
 ==Result/Conclusion==
 * Created RNotebook and successfully conducted differential gene expression by plotting visual representations and thresholded over-representation analysis. 
-** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.Rmd  A1.Rmd]
-** [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.html  A1.html]
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/main/A2.Rmd  A2.Rmd]
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/main/A2.html  A2.html]
 
 <br>
 
