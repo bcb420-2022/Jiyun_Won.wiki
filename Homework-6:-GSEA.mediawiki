@@ -1,0 +1,46 @@
+__TOC__
+
+------
+Time estimated: 2 h; taken: 3 h; <br>
+Date started: 2022-03-22; completed: 2022-03-22
+------
+
+==Objective==
+* Perform a GSEA pre-ranked analysis using the given parameters. 
+
+==Procedure==
+* Download GSEA program 
+* Download baderlab genesets (lecture) 
+* Run GSEA and interpret the results. 
+
+==Result==
+'''1. Explain the reasons for using each of the above parameters. <br> '''
+* The geneset size limit will provide more specific and accurate results. Too large geneset could increase the runtime and too small geneset could result in inaccurate results. 
+* Bader lab geneset containing GO biological process and no IEA used to reflect significantly enriched genesets. The geneset is used to interpret the ranked file input, members of the immunoreactive gene and mesochymal gene list. 
+* The geneset permutation is used for calculating enrichment scores. Improve accuracy by testing each permutation and calculating new statistics for each. <br>
+
+'''2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?'''  <br>
+<br>
+Epithelial Mesenchymal transition : HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION  <br> 
+<br>
+'''a.''' What is its pvalue, ES, NES and FDR associated with it. <br>
+* pvalue: 0.000, ES: 0.86, NES: 2.55, FDR: 0.000
+'''b.''' How many genes in its leading edge? <br>
+* 145
+'''c.''' What is the top gene associated with this geneset. <br>
+* FBN1
+<br>
+Interferon Alpha response : HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE <br>
+<br>
+'''a.''' What is its pvalue, ES, NES and FDR associated with it. <br>
+* pvalue: 0.000, ES: -0.86, NES: -2.91, FDR: 0.000
+
+'''b.''' How many genes in its leading edge? <br>
+* 79
+'''c.''' What is the top gene associated with this geneset. <br>
+* PROCR
+<br>
+
+==Reference==
+1. Bader G. baderlab. Bader Labs, University of Toronto. http://download.baderlab.org/EM_Genesets/. <br> 
+2. Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., ... & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences, 102(43), 15545-15550.
