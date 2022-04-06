@@ -1,0 +1,85 @@
+__TOC__
+
+-----
+Time estimated: 20 h; taken:  20h; <br>
+Date started: 2022-04-04; completed: 2022-04-06
+-----
+
+==Objective==
+* Conduct Non-Thresholded gene set enrichment analysis using GSEA. 
+* Visualize and Interpret the results using Cytoscape. 
+
+==Procedure==
+* Download programs to use: Cytoscape and associated applications, GSEA 
+* Perform GSEA ranked analysis 
+* Use GMT file from GSEA analysis to create an enrichment map in Cytoscape. 
+* Analyze and interpret. 
+
+=== Non-Thresholded Gene Set Enrichment Analysis ===
+* Utilizing the code from the lecture slide, download bader lab gene set into gmt file and get ranked gene set from A2 as a rnk file. 
+* Ran GSEA preranked analysis on GSEA GUI. 
+* I ran GSEA Pre-Ranked after adjusting the parameters as:
+  ** Number of Permutations: 1000
+  ** No_Collapse 
+  ** Max Size: 200 
+  ** Min Size: 15
+
+* na_pos
+  ** 3894 out of 5387 gene sets 
+  ** 1369 gene sets are significant at FDR < 25%
+  ** 497 gene sets are significantly enriched at nominal pvalue < 5% 
+  ** Detailed snapshot of enrichment results: file:///Users/karenwon/gsea_home/output/apr06/my_analysis.GseaPreranked.1649226188805/pos_snapshot.html
+  
+
+* na_neg
+  ** 1493 out of 5387 gene sets 
+  ** 794 gene sets are significantly enriched at FDR < 25%
+  ** 681 gene sets are significantly enriched at nominal pvalue < 5% 
+  ** Detailed snapshot of enrichment results: file:///Users/karenwon/gsea_home/output/apr06/my_analysis.GseaPreranked.1649226188805/neg_snapshot.html
+  
+
+=== Create Enrichment Map (Cytoscape) ===
+* Using the enrichment analysis results from running GSEA, the files were inserted to the cytoscape program. 
+* The map was organized with the autoannotate tool as well as manual edits. 
+* The Enrichment Map is simplified with major theme clusters. Some largest themes include Immune Regulation immunity, Immune Response cell, Regulation cell differentiation, and apc g1 degradation. 
+
+===Interpretation ===
+1. Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods?
+
+According to the map the up-regulated genes reveal the most interaction with the immune response cell and it is connected to other major themes such as immune regulation, regulation cell differentiation, inferon gamma negative, etc. 
+These main terms support the conclusion of the original paper as the immune system cells induces the regulation of the cancer growth. 
+As high Immunoglobuline (IG), cancer-derived Ig are known to be present in cancer cells including carcinomas of breast, this also supports the reason why the major terms are present in the map and justifies the original paper. 
+The major down-regulated term demonstrated in the map is the APC degradation. The APC plays a role in suppressing a tumor so the degradation suggests that the suppressor is inadequate in preventing the cancer cell growth. 
+These similar terms (such as immune response) were also predicted using g:profiler in A2. Therefore, we can conclude that the major causation of the disease in this case is due to immune response malfunction. 
+
+2. Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result? 
+
+Research paper that support the result concluded in this study could be (Nestler et al., 2022) The paper states that the pathways relevant to immune system processes are highly visible and that most of the differentially expressed genes are also the immune related. Therefore concluded that the role of immune processes are significant in tumours. Another paper ((Jin et al., 2021)) adds to the evidence that their study revealed the immune cells (specifically TME immune cell in this case) functionally affected the progression of breast cancer. THe paper suggests that the TME of breast cancer is involved in multiple immunosuppression, which interacts with tumor cell metastasis. 
+
+
+==Result/Conclusion==
+* Created RNotebook and successfully conducted non-thresholded gene set enrichment analysis and generated enrichment map. 
+* Through the analysis I was able to obtain insight into the enrichment analysis and the study conducted in A2 and the original paper were justified through the conclusion derived. 
+
+** [https://github.com/bcb420-2022/Jiyun_Won/blob/main/A2.Rmd  A3.Rmd]
+** [ A3.html]
+
+<br>
+
+== References == 
+
+Cui, M., Huang, J., Zhang, S., Liu, Q., Liao, Q., &amp; Qiu, X. (1AD, January 1). Immunoglobulin expression in cancer cells and its critical roles in tumorigenesis. Frontiers. Retrieved April 7, 2022, from https://www.frontiersin.org/articles/10.3389/fimmu.2021.613530/full 
+
+Disis, M. L. (2010, October 10). Immune Regulation of cancer. Journal of clinical oncology : official journal of the American Society of Clinical Oncology. Retrieved April 7, 2022, from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3041789/ 
+
+Goh, J. Y., Feng, M., Wang, W., Oguz, G., Yatim, S. M. J. M., Lee, P. L., Bao, Y., Lim, T. H., Wang, P., Tam, W. L., Kodahl, A. R., Lyng, M. B., Sarma, S., Lin, S. Y., Lezhava, A., Yap, Y. S., Lim, A. S. T., Hoon, D. S. B., Ditzel, H. J., … Yu, Q. (2017, September 25). Chromosome 1q21.3 amplification is a trackable biomarker and actionable target for breast cancer recurrence. Nature News. Retrieved April 7, 2022, from https://www.nature.com/articles/nm.4405 
+
+Jin, J., Li, Y., Zhao, Q., Chen, Y., Fu, S., &amp; Wu, J. B. (2021, May 6). Coordinated regulation of immune contexture: Crosstalk between STAT3 and immune cells during breast cancer progression - cell communication and signaling. BioMed Central. Retrieved April 7, 2022, from https://biosignaling.biomedcentral.com/articles/10.1186/s12964-021-00705-2 
+
+Nestler, T., Dalvi, P., Haidl, F., Wittersheim, M., von Brandenstein, M., Paffenholz, P., Wagener-Ryczek, S., Pfister, D., Koitzsch, U., Hellmich, M., Buettner, R., Odenthal, M., &amp; Heidenreich, A. (2022, January 12). Transcriptome analysis reveals upregulation of immune response pathways at the invasive tumour front of metastatic seminoma germ cell tumours. Nature News. Retrieved April 7, 2022, from https://www.nature.com/articles/s41416-021-01621-5 
+
+Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
+
+Ruth Isserlin, Course Lectures (2022)
+
+
