@@ -28,14 +28,14 @@ Date started: 2022-04-04; completed: 2022-04-06
 ** 3894 out of 5387 gene sets 
 ** 1369 gene sets are significant at FDR < 25%
 ** 497 gene sets are significantly enriched at nominal pvalue < 5% 
-** Detailed snapshot of enrichment results: file:///Users/karenwon/gsea_home/output/apr06/my_analysis.GseaPreranked.1649226188805/pos_snapshot.html
+** [file:///Users/karenwon/gsea_home/output/apr06/my_analysis.GseaPreranked.1649226188805/pos_snapshot.html Detailed snapshot of enrichment results]
  
 
 * na_neg:
 **1493 out of 5387 gene sets 
 **794 gene sets are significantly enriched at FDR < 25%
 **681 gene sets are significantly enriched at nominal pvalue < 5% 
-** Detailed snapshot of enrichment results: file:///Users/karenwon/gsea_home/output/apr06/my_analysis.GseaPreranked.1649226188805/neg_snapshot.html
+** [file:///Users/karenwon/gsea_home/output/apr06/my_analysis.GseaPreranked.1649226188805/neg_snapshot.html Detailed snapshot of enrichment results]
   
 
 === Create Enrichment Map (Cytoscape) ===
