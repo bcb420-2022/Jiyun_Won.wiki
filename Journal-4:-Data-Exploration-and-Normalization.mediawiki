@@ -52,7 +52,7 @@ keep = rowSums(cpms >1) >=10
 ca125_exp_filtered = ca125_exp[keep,]
 ```
 
-===Normalizationn===
+===Normalization===
 * Normalization Methods: 
 ** Total Count Normalizaton - Divide values in a sample by the total reads for the run. 
 ** RPKM, FPKM - similar to Total Count Normalization, but takes into account the length of the transcript into the calculation. 
