@@ -1,0 +1,96 @@
+__TOC__
+
+------
+Time estimated: 2 h; taken: 2 h; <br>
+Week 4 Lecture 
+------
+
+==Objective==
+* Learn about Data exploration 
+* How to conduct Data processing and Normalization 
+
+
+
+==Procedure/Result==
+* Lecture Review 
+
+===Data Exploration===
+* Getting GEO description of the dataset (ex. GSE84054) 
+```{r}
+gse <- getGEO("GSE84054",GSEMatrix=FALSE)
+kable(data.frame(head(Meta(gse))), format = "html")
+```
+* Getting the expression Data 
+```{r}
+sfiles = getGEOSuppFiles('GSE84054')
+fnames = rownames(sfiles)
+# Read
+ca125_exp = read.delim(fnames[1],header=TRUE,
+ check.names = FALSE)
+# view as table
+kable(ca125_exp[1:15,1:5], format = "html")
+```
+* Cleaning the Data 
+** Check if there are any unique genes or non-genes. 
+** Clean Data by excluding unnecessary genes. 
+```{r}
+# Number of genes for measurements
+dim(ca125_exp)
+# Column names 
+colnames(ca125_exp)
+# Summarized gene counts 
+summarized_gene_counts <- sort(table(ca125_exp$gname),
+decreasing = TRUE)
+```
+** Need to filter out genes with low counts - Using edgeR, filter weakly expressed and noninformative features. 
+```{r}
+# convert counts into cpm (counts per million) because edgeR package uses cpm 
+cpms = cpm(ca125_exp[,3:22])
+rownames(cpms) <- ca125_exp[,1]
+# get rid of low counts 
+keep = rowSums(cpms >1) >=10
+ca125_exp_filtered = ca125_exp[keep,]
+```
+
+===Normalizationn===
+* Normalization Methods: 
+** Total Count Normalizaton - Divide values in a sample by the total reads for the run. 
+** RPKM, FPKM - similar to Total Count Normalization, but takes into account the length of the transcript into the calculation. 
+
+* Generate randomly selected numbers ( a set of 1000) 
+```{r} 
+r <- rnorm(1000, mean=0, sd=1)
+# histogram
+hist(r,freq = FALSE,breaks = 30,
+ xlim = c(-4, 4),ylim = c(0, 1),
+ main = "Normal Distribution",
+ xlab = "x",ylab = "f(x)", col = "yellow")
+```
+<img width="551" alt="Screen Shot 2022-04-09 at 2 12 29 AM" src="https://user-images.githubusercontent.com/77912890/162489908-b39ca291-e89a-471b-8f00-15e1a17c91f4.png">
+
+* Distribution of the data (BoxPlot) 
+```{r}
+data2plot <- log2(cpm(ca125_exp_filtered[,3:22]))
+boxplot(data2plot, xlab = "Samples", ylab = "log2 CPM",
+ las = 2, cex = 0.5, cex.lab = 0.5,
+ cex.axis = 0.5, main = "CA125 RNASeq Samples")
+abline(h = median(apply(data2plot, 2, median)),
+ col = "green", lwd = 0.6, lty = "dashed")
+```
+<img width="509" alt="Screen Shot 2022-04-09 at 2 14 21 AM" src="https://user-images.githubusercontent.com/77912890/162490161-efc40d75-9899-4012-ac85-0dc994b9cedc.png">
+
+* Specialized Normalization Technique for RNASeq 
+** TMM - Trimmed Mean of M-Values 
+*** edgeR package 
+** RLE - Relative Log Expression 
+*** DESeq package 
+
+==Conclusion==
+* Learned about Data exploration and Normalization process. 
+* Learned how to clean data and process normalization. 
+* Normalization method is important in data analysis pipeline. It can effect one's down stream results
+* Next: Learn about Identifier Mapping 
+
+==Reference==
+Ruth Isserlin, Course Lectures (2022)
+
