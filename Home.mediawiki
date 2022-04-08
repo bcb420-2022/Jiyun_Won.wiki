@@ -9,6 +9,9 @@ Welcome to the Jiyun_Won wiki!
 [[Journal 1: Account Setup]] <br>
 [[Journal 2: Docker Setup]] <br>
 [[Journal 3: R Basics Review]] <br>
+[[Journal 4: Data Exploration and Normalization]] <br>
+[[Journal 5: Identifier Mapping]] <br>
+[[Journal 6: Differential Expression]] <br>
 [[Homework 4: Annotation Sources]] <br>
 [[Homework 5: G:Profiler]] <br>
 [[Homework 6: GSEA]] <br>
